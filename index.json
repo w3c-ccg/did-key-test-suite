@@ -22,9 +22,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:11b19535-4a49-44cc-8a4c-86cebaeff551",
+              "_testId": "urn:uuid:88e46aa3-3c44-4e74-b2b2-7e9658611e11",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -35,7 +35,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 400,
+                "_idleStart": 442,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -57,9 +57,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:62637ebd-b0e4-4469-bd27-dda09738abef",
+              "_testId": "urn:uuid:5c8e0ff9-9ae3-4f4e-a404-fd2dce2ecfe2",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -70,12 +70,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 401,
+                "_idleStart": 444,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 874,
+              "duration": 960,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -98,9 +98,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:44986095-660c-44e1-a9f1-f45bd277b535",
+              "_testId": "urn:uuid:fca58939-d986-4cfe-ba88-5dd0a78e3665",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -111,7 +111,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1278,
+                "_idleStart": 1408,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -133,9 +133,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:fa50cdff-715f-45da-896b-ca958cf0039d",
+              "_testId": "urn:uuid:1c270565-952f-4170-a36d-eeabdc45910a",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -146,12 +146,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1278,
+                "_idleStart": 1408,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 311,
+              "duration": 357,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -174,9 +174,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:6828dbde-564c-477d-b53c-dbd82f90c009",
+              "_testId": "urn:uuid:b4e7b244-0cd1-492c-b2cb-3cdaa85ed832",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -187,7 +187,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1591,
+                "_idleStart": 1766,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -209,9 +209,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:7e3e8161-0e32-4523-8f3b-7040a9b5e06f",
+              "_testId": "urn:uuid:94c09111-6d72-411a-b0c5-0af02292833a",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -222,12 +222,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1591,
+                "_idleStart": 1766,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 327,
+              "duration": 376,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -250,9 +250,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:8d879cad-ab19-4b49-96ea-25fd54f154ab",
+              "_testId": "urn:uuid:3ce0a390-7900-4efc-9ee1-0d69e5012c94",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -263,7 +263,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1920,
+                "_idleStart": 2144,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -285,9 +285,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:775ba6a1-50a7-4658-aece-8b450355b1b0",
+              "_testId": "urn:uuid:efb5a99e-b63e-455d-b097-1a6e2ad9a2a1",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -298,12 +298,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1920,
+                "_idleStart": 2144,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 317,
+              "duration": 363,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -326,9 +326,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:2bdee366-be36-4581-bde1-05fae546b85f",
+              "_testId": "urn:uuid:5c22b364-af43-4c2a-8ec1-f981925e228f",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -339,12 +339,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 2238,
+                "_idleStart": 2508,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 365,
+              "duration": 331,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -367,9 +367,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:91506f43-edaf-472a-b820-f05acac513ed",
+              "_testId": "urn:uuid:23a4385a-4bd6-47d8-8e3e-16f0dd46a189",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -380,12 +380,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 2604,
+                "_idleStart": 2839,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 393,
+              "duration": 348,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -407,7 +407,7 @@
               "_currentRetry": 0,
               "pending": true,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
               "state": "pending"
             },
@@ -424,9 +424,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:b0cbd522-6860-40a7-97bb-98f3c7e2957b",
+              "_testId": "urn:uuid:86bd2114-084b-485e-87ce-107e2b9afedd",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -437,12 +437,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 2998,
+                "_idleStart": 3188,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 143,
+              "duration": 165,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -465,9 +465,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:bf7210fd-358a-4cc7-821e-e2d86d763790",
+              "_testId": "urn:uuid:9ce2580f-9877-4af3-9fb7-283f8998e9a1",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -478,20 +478,20 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 3143,
+                "_idleStart": 3354,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 337,
+              "duration": 387,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
-                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { vary: 'Origin,Access-Control-Request-Method,Access-Control-Request-Headers', date: 'Sun, 15 Nov 2026 12:31:47 GMT', 'access-control-allow-origin': '*', 'content-type': 'application/did-resolution;charset=utf-8', 'transfer-encoding': 'chunked', Authorization: 'sanitized to prevent exposure of secrets' }, body: null, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
+                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { vary: 'Origin,Access-Control-Request-Method,Access-Control-Request-Headers', date: 'Sun, 22 Nov 2026 13:06:36 GMT', 'access-control-allow-origin': '*', 'content-type': 'application/did-resolution;charset=utf-8', 'transfer-encoding': 'chunked', Authorization: 'sanitized to prevent exposure of secrets' }, body: null, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
                 "showDiff": false,
                 "actual": {},
                 "operator": "notStrictEqual",
-                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { vary: 'Origin,Access-Control-Request-Method,Access-Control-Request-Headers', date: 'Sun, 15 Nov 2026 12:31:47 GMT', 'access-control-allow-origin': '*', 'content-type': 'application/did-resolution;charset=utf-8', 'transfer-encoding': 'chunked', Authorization: 'sanitized to prevent exposure of secrets' }, body: null, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:214:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { vary: 'Origin,Access-Control-Request-Method,Access-Control-Request-Headers', date: 'Sun, 22 Nov 2026 13:06:36 GMT', 'access-control-allow-origin': '*', 'content-type': 'application/did-resolution;charset=utf-8', 'transfer-encoding': 'chunked', Authorization: 'sanitized to prevent exposure of secrets' }, body: null, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:214:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
               }
             },
             {
@@ -507,9 +507,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:49ec0211-05ad-4339-8b69-374c46a8033a",
+              "_testId": "urn:uuid:ac5c3b8a-48a8-4276-a0c4-f0ce515124cc",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -520,12 +520,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 3481,
+                "_idleStart": 3742,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 323,
+              "duration": 353,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -548,9 +548,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:e8461fbf-baec-48d2-b83e-3d2bece6a1b9",
+              "_testId": "urn:uuid:dc71ea5d-8e9e-4d27-8000-4f618ce0784d",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -561,12 +561,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 3804,
+                "_idleStart": 4095,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 338,
+              "duration": 336,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -589,9 +589,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:96967510-52bf-4811-a808-a3fbbe5f74be",
+              "_testId": "urn:uuid:486144e1-4052-48ab-8148-f1ed30a346d2",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -602,12 +602,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4142,
+                "_idleStart": 4432,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 327,
+              "duration": 362,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -631,9 +631,9 @@
           "_onlyTests": [],
           "_onlySuites": [],
           "delayed": false,
-          "parent": "TLqeDCxP32Jdwh5cn-_5J",
+          "parent": "bVFANG-2GXMRSv_jcZOB7",
           "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-          "_testId": "urn:uuid:02259d06-25ad-4990-abec-406343e4c3e9"
+          "_testId": "urn:uuid:dcb90101-c291-40de-a382-5d279f725a6a"
         },
         {
           "title": "Procivis One Core",
@@ -653,9 +653,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:27eb4af6-7264-4f45-a5db-216999b98b56",
+              "_testId": "urn:uuid:03aef34a-7f55-4cdc-a219-c13feeb3c89f",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -666,12 +666,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4471,
+                "_idleStart": 4795,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 1,
+              "duration": 0,
               "state": "passed",
               "speed": "fast"
             },
@@ -688,9 +688,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:0ed5cfd0-5b40-4f1b-8d06-2fd61442455f",
+              "_testId": "urn:uuid:5fd19c3a-df8c-49ae-951e-b10c85ae8153",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -701,12 +701,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4471,
+                "_idleStart": 4795,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 553,
+              "duration": 730,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -736,9 +736,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:207e5eab-2a62-4737-a9bc-d642662cdbf3",
+              "_testId": "urn:uuid:20cf222f-0e9b-47b3-a0d1-db540abc04bc",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -749,7 +749,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5026,
+                "_idleStart": 5526,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -771,9 +771,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:ef8683f8-bc0d-4870-bc36-b5114f622008",
+              "_testId": "urn:uuid:857dd60f-8ec4-4909-9935-58b6f4ac5490",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -784,12 +784,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5026,
+                "_idleStart": 5526,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 128,
+              "duration": 167,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -821,9 +821,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:75cba2e4-a212-4f02-a600-47b9abdc8ca2",
+              "_testId": "urn:uuid:d1af4be6-7e86-4350-8492-c33127ff0745",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -834,7 +834,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5156,
+                "_idleStart": 5694,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -856,9 +856,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:07d7c560-17f8-4115-9428-8459b3825b00",
+              "_testId": "urn:uuid:46b79d23-dea9-4172-b759-4a1826461478",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -869,12 +869,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5156,
+                "_idleStart": 5694,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 120,
+              "duration": 166,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -906,9 +906,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:5f44700d-99fd-4e1e-8bde-44af3ae41389",
+              "_testId": "urn:uuid:9404766e-8c9c-4bb8-aaee-98893b52fd20",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -919,12 +919,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5276,
+                "_idleStart": 5860,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             },
@@ -941,9 +941,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:61e7f321-fad6-42be-9225-c8486ae1fe9c",
+              "_testId": "urn:uuid:94867ce1-2ce2-4325-9752-c603f7725ef7",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -954,12 +954,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5277,
+                "_idleStart": 5861,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 119,
+              "duration": 164,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -991,9 +991,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:9ae935fa-bbc2-4e08-a3e2-ef3fda76d460",
+              "_testId": "urn:uuid:bd5d923a-c186-4f3c-929d-791911a8b8d0",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -1004,12 +1004,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5396,
+                "_idleStart": 6025,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 118,
+              "duration": 164,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -1039,9 +1039,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:19801a2e-5162-4840-afd1-949f96d2ab21",
+              "_testId": "urn:uuid:d320163d-774c-4c86-880d-092f8529fe37",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -1052,12 +1052,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5515,
+                "_idleStart": 6189,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 120,
+              "duration": 163,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -1088,7 +1088,7 @@
               "_currentRetry": 0,
               "pending": true,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
               "state": "pending"
             },
@@ -1105,9 +1105,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:ad06e6d9-13ef-4f99-8eed-72a87bdf95c7",
+              "_testId": "urn:uuid:dc7050c8-640f-4719-9fdb-adb6eabef0e6",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -1118,12 +1118,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5635,
+                "_idleStart": 6354,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 119,
+              "duration": 164,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -1153,9 +1153,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:5046bcab-8a98-40b8-8c73-fc7fb8964277",
+              "_testId": "urn:uuid:2556a3c8-092c-442a-8f37-60099ae7e742",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -1166,20 +1166,20 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5755,
+                "_idleStart": 6518,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 128,
+              "duration": 174,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
-                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { 'cache-control': 'no-store', 'content-length': '1277', 'content-type': 'application/json', date: 'Sun, 15 Nov 2026 12:31:50 GMT', pragma: 'no-cache', 'referrer-policy': 'strict-origin-when-cross-origin', 'strict-transport-security': 'max-age=31536000; includeSubDomains; preload', 'x-content-type-options': 'nosniff', 'x-frame-options': 'DENY', 'x-xss-protection': '1; mode=block', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
+                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { 'cache-control': 'no-store', 'content-length': '1277', 'content-type': 'application/json', date: 'Sun, 22 Nov 2026 13:06:40 GMT', pragma: 'no-cache', 'referrer-policy': 'strict-origin-when-cross-origin', 'strict-transport-security': 'max-age=31536000; includeSubDomains; preload', 'x-content-type-options': 'nosniff', 'x-frame-options': 'DENY', 'x-xss-protection': '1; mode=block', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
                 "showDiff": false,
                 "actual": {},
                 "operator": "notStrictEqual",
-                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { 'cache-control': 'no-store', 'content-length': '1277', 'content-type': 'application/json', date: 'Sun, 15 Nov 2026 12:31:50 GMT', pragma: 'no-cache', 'referrer-policy': 'strict-origin-when-cross-origin', 'strict-transport-security': 'max-age=31536000; includeSubDomains; preload', 'x-content-type-options': 'nosniff', 'x-frame-options': 'DENY', 'x-xss-protection': '1; mode=block', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:214:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { 'cache-control': 'no-store', 'content-length': '1277', 'content-type': 'application/json', date: 'Sun, 22 Nov 2026 13:06:40 GMT', pragma: 'no-cache', 'referrer-policy': 'strict-origin-when-cross-origin', 'strict-transport-security': 'max-age=31536000; includeSubDomains; preload', 'x-content-type-options': 'nosniff', 'x-frame-options': 'DENY', 'x-xss-protection': '1; mode=block', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:214:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
               }
             },
             {
@@ -1195,9 +1195,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:8d4c9abd-3819-478a-947c-d2d247ed4c4e",
+              "_testId": "urn:uuid:9e2f3d34-57d2-4fb0-8cbb-287b32e0f6f0",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -1208,12 +1208,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5883,
+                "_idleStart": 6692,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 118,
+              "duration": 163,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -1236,9 +1236,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:104be943-0873-41e3-9a00-81d0f61a22d2",
+              "_testId": "urn:uuid:dd6a6306-d889-4662-8dc9-d65f739c1f3f",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -1249,12 +1249,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6001,
+                "_idleStart": 6856,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 119,
+              "duration": 165,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -1277,9 +1277,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:d9900d2b-19ca-4b1f-93c4-d25e9d0abc15",
+              "_testId": "urn:uuid:4ca97d17-8c3a-49f2-89be-e11aac4e24ef",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -1290,12 +1290,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6122,
+                "_idleStart": 7021,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 118,
+              "duration": 163,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -1319,9 +1319,9 @@
           "_onlyTests": [],
           "_onlySuites": [],
           "delayed": false,
-          "parent": "TLqeDCxP32Jdwh5cn-_5J",
+          "parent": "bVFANG-2GXMRSv_jcZOB7",
           "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-          "_testId": "urn:uuid:40e9f2b4-ac35-4d93-99fd-cf8091bf95e0"
+          "_testId": "urn:uuid:279b9f39-eea5-45e9-9779-5ec8b427ca7d"
         },
         {
           "title": "SpruceID",
@@ -1341,9 +1341,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:842e9f3a-5301-4929-b606-29c2961dcb6e",
+              "_testId": "urn:uuid:36511ff4-caa0-4636-82ff-560e7617d306",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -1354,7 +1354,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6240,
+                "_idleStart": 7186,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -1376,9 +1376,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:8fc9fa2e-4ed2-4b81-a7c2-4441e43b379c",
+              "_testId": "urn:uuid:00733a2d-8f4b-4efa-a6fb-804bee7b72f6",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -1389,12 +1389,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6240,
+                "_idleStart": 7186,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 275,
+              "duration": 437,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -1417,9 +1417,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:a9d69e9d-f762-47cf-90c8-3b1f8788ca43",
+              "_testId": "urn:uuid:b9b14d03-a4c9-42ee-b448-b78c6c7593db",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -1430,12 +1430,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6516,
+                "_idleStart": 7623,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             },
@@ -1452,9 +1452,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:20de2090-2351-4537-9689-72d45edb3f27",
+              "_testId": "urn:uuid:4f9e438f-b24a-44e9-97cf-6ff58df89b9c",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -1465,20 +1465,20 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6516,
+                "_idleStart": 7624,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 67,
+              "duration": 116,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
-                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '42', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5ae4678dcdbacde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
+                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:41 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '42', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5e8271eab40dc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
                 "showDiff": false,
                 "actual": {},
                 "operator": "notStrictEqual",
-                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '42', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5ae4678dcdbacde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:92:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:41 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '42', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5e8271eab40dc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:92:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
               }
             },
             {
@@ -1494,9 +1494,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:01dc20a2-c730-49ed-bf68-32f0eb48b42c",
+              "_testId": "urn:uuid:103730bb-2e1f-4c4b-8fa4-795a151d1d72",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -1507,7 +1507,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6584,
+                "_idleStart": 7741,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -1529,9 +1529,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:83a22e56-5477-43ca-8855-863ffdd83fa0",
+              "_testId": "urn:uuid:b3de6338-435f-416c-ae41-d3f37f428729",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -1542,20 +1542,20 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6585,
+                "_idleStart": 7741,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 63,
+              "duration": 118,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
-                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '34', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5ae46794d47acde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
+                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:41 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '34', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5e8271f6d6edc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
                 "showDiff": false,
                 "actual": {},
                 "operator": "notStrictEqual",
-                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '34', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5ae46794d47acde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:114:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:41 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '34', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5e8271f6d6edc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:114:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
               }
             },
             {
@@ -1571,9 +1571,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:452d904b-a006-43cb-b28d-467d7fae2e21",
+              "_testId": "urn:uuid:a246eef5-47ce-4843-96bd-48d147ff2636",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -1584,7 +1584,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6649,
+                "_idleStart": 7859,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -1606,9 +1606,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:7154ae16-5ff7-4e1d-b723-df9a8579ccc5",
+              "_testId": "urn:uuid:ffc4956b-8d80-4077-b193-ea30c6889f54",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -1619,20 +1619,20 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6649,
+                "_idleStart": 7859,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 54,
+              "duration": 115,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
-                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '34', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5ae4679ada9acde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
+                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:41 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '34', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5e827202f99dc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
                 "showDiff": false,
                 "actual": {},
                 "operator": "notStrictEqual",
-                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '34', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5ae4679ada9acde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:140:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:41 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '34', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5e827202f99dc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:140:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
               }
             },
             {
@@ -1648,9 +1648,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:a90889b1-ddc7-465c-bb4f-a410aea61e00",
+              "_testId": "urn:uuid:c1d725c3-73da-4771-affd-adee9ec110ec",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -1661,12 +1661,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6704,
+                "_idleStart": 7976,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 72,
+              "duration": 113,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -1689,9 +1689,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:739a25ff-ec83-4ed7-a8db-a625a7b6790e",
+              "_testId": "urn:uuid:0cea0fda-4191-48fc-81dd-38ee86287be6",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -1702,20 +1702,20 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6776,
+                "_idleStart": 8089,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 192,
+              "duration": 118,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
-                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'transfer-encoding': 'chunked', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', 'content-encoding': 'gzip', server: 'cloudflare', 'cf-ray': 'a5ae467a7e69acde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
+                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:41 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'transfer-encoding': 'chunked', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', 'content-encoding': 'gzip', server: 'cloudflare', 'cf-ray': 'a5e827219b70dc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
                 "showDiff": false,
                 "actual": {},
                 "operator": "notStrictEqual",
-                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'transfer-encoding': 'chunked', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', 'content-encoding': 'gzip', server: 'cloudflare', 'cf-ray': 'a5ae467a7e69acde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:174:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:41 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'transfer-encoding': 'chunked', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', 'content-encoding': 'gzip', server: 'cloudflare', 'cf-ray': 'a5e827219b70dc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:174:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
               }
             },
             {
@@ -1730,7 +1730,7 @@
               "_currentRetry": 0,
               "pending": true,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
               "state": "pending"
             },
@@ -1747,9 +1747,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:85828062-ee7e-4e05-aa6a-7a558125c1e9",
+              "_testId": "urn:uuid:519780d3-814a-4798-b43b-e94c18d96546",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -1760,12 +1760,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6968,
+                "_idleStart": 8207,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 57,
+              "duration": 122,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -1788,9 +1788,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:09e0dc31-3b5d-43e4-9a24-a21a7d59a41c",
+              "_testId": "urn:uuid:154039d2-ad7e-49cd-a3eb-082d1f4da2a9",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -1801,20 +1801,20 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7026,
+                "_idleStart": 8329,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 78,
+              "duration": 98,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
-                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '37', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5ae467c0fedacde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
+                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:41 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '37', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5e827231f95dc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
                 "showDiff": false,
                 "actual": {},
                 "operator": "notStrictEqual",
-                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '37', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5ae467c0fedacde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:214:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:41 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '37', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5e827231f95dc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:214:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
               }
             },
             {
@@ -1830,9 +1830,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:cfd55463-f318-40ee-88ff-5f77a68f52c9",
+              "_testId": "urn:uuid:c3bc424f-2fb4-4fc3-877a-d38cce6b7a12",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -1843,20 +1843,20 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7105,
+                "_idleStart": 8427,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 78,
+              "duration": 386,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
-                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'transfer-encoding': 'chunked', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', 'content-encoding': 'gzip', server: 'cloudflare', 'cf-ray': 'a5ae467c885bacde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
+                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:42 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'transfer-encoding': 'chunked', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', 'content-encoding': 'gzip', server: 'cloudflare', 'cf-ray': 'a5e82723b8fddc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
                 "showDiff": false,
                 "actual": {},
                 "operator": "notStrictEqual",
-                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'transfer-encoding': 'chunked', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', 'content-encoding': 'gzip', server: 'cloudflare', 'cf-ray': 'a5ae467c885bacde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:231:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:42 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'transfer-encoding': 'chunked', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', 'content-encoding': 'gzip', server: 'cloudflare', 'cf-ray': 'a5e82723b8fddc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:231:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
               }
             },
             {
@@ -1872,9 +1872,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:4c75a109-55b8-4d6e-bea4-12d0939616b4",
+              "_testId": "urn:uuid:6453395a-c427-4b35-8150-d550ed024c84",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -1885,20 +1885,20 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7184,
+                "_idleStart": 8814,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 57,
+              "duration": 98,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
-                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '32', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5ae467d08d4acde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
+                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:42 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '32', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5e827261f21dc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
                 "showDiff": false,
                 "actual": {},
                 "operator": "notStrictEqual",
-                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '32', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5ae467d08d4acde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:248:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:42 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '32', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5e827261f21dc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:248:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
               }
             },
             {
@@ -1914,9 +1914,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:ce98d214-b9eb-4dab-b0ea-636d1699836b",
+              "_testId": "urn:uuid:171a7421-f5ff-4f48-86fe-d45f15d762f1",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -1927,12 +1927,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7242,
+                "_idleStart": 8913,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 57,
+              "duration": 102,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -1966,9 +1966,9 @@
           "_onlyTests": [],
           "_onlySuites": [],
           "delayed": false,
-          "parent": "TLqeDCxP32Jdwh5cn-_5J",
+          "parent": "bVFANG-2GXMRSv_jcZOB7",
           "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-          "_testId": "urn:uuid:41f40748-c478-4fbc-84ae-129f13418188"
+          "_testId": "urn:uuid:689ff71b-885b-4225-8e8a-4f53ed4fcce1"
         }
       ],
       "root": false,
@@ -1984,7 +1984,7 @@
       "_onlyTests": [],
       "_onlySuites": [],
       "delayed": false,
-      "parent": "3CWWmZe72-NOtOrUWSLGH",
+      "parent": "LkZ9Di8_JaWS2vTtFTvkk",
       "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
       "summary": {},
       "matrix": true,
@@ -1992,7 +1992,7 @@
       "rowLabel": "Test Name",
       "columnLabel": "did:key Resolver",
       "reportData": [],
-      "_testId": "urn:uuid:c4779913-1699-42a9-b8ea-2c5dbff16753",
+      "_testId": "urn:uuid:3c33b731-1564-4c5d-95fb-1492bcca0a29",
       "columns": [
         "DIF",
         "Procivis One Core",
@@ -2015,9 +2015,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:11b19535-4a49-44cc-8a4c-86cebaeff551",
+              "_testId": "urn:uuid:88e46aa3-3c44-4e74-b2b2-7e9658611e11",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2028,7 +2028,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 400,
+                "_idleStart": 442,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2050,9 +2050,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:27eb4af6-7264-4f45-a5db-216999b98b56",
+              "_testId": "urn:uuid:03aef34a-7f55-4cdc-a219-c13feeb3c89f",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2063,12 +2063,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4471,
+                "_idleStart": 4795,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 1,
+              "duration": 0,
               "state": "passed",
               "speed": "fast"
             },
@@ -2085,9 +2085,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:842e9f3a-5301-4929-b606-29c2961dcb6e",
+              "_testId": "urn:uuid:36511ff4-caa0-4636-82ff-560e7617d306",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2098,7 +2098,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6240,
+                "_idleStart": 7186,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2125,9 +2125,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:62637ebd-b0e4-4469-bd27-dda09738abef",
+              "_testId": "urn:uuid:5c8e0ff9-9ae3-4f4e-a404-fd2dce2ecfe2",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2138,12 +2138,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 401,
+                "_idleStart": 444,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 874,
+              "duration": 960,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -2166,9 +2166,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:0ed5cfd0-5b40-4f1b-8d06-2fd61442455f",
+              "_testId": "urn:uuid:5fd19c3a-df8c-49ae-951e-b10c85ae8153",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2179,12 +2179,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4471,
+                "_idleStart": 4795,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 553,
+              "duration": 730,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -2214,9 +2214,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:8fc9fa2e-4ed2-4b81-a7c2-4441e43b379c",
+              "_testId": "urn:uuid:00733a2d-8f4b-4efa-a6fb-804bee7b72f6",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2227,12 +2227,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6240,
+                "_idleStart": 7186,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 275,
+              "duration": 437,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -2260,9 +2260,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:44986095-660c-44e1-a9f1-f45bd277b535",
+              "_testId": "urn:uuid:fca58939-d986-4cfe-ba88-5dd0a78e3665",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2273,7 +2273,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1278,
+                "_idleStart": 1408,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2295,9 +2295,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:207e5eab-2a62-4737-a9bc-d642662cdbf3",
+              "_testId": "urn:uuid:20cf222f-0e9b-47b3-a0d1-db540abc04bc",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2308,7 +2308,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5026,
+                "_idleStart": 5526,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2330,9 +2330,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:a9d69e9d-f762-47cf-90c8-3b1f8788ca43",
+              "_testId": "urn:uuid:b9b14d03-a4c9-42ee-b448-b78c6c7593db",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2343,12 +2343,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6516,
+                "_idleStart": 7623,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             }
@@ -2370,9 +2370,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:fa50cdff-715f-45da-896b-ca958cf0039d",
+              "_testId": "urn:uuid:1c270565-952f-4170-a36d-eeabdc45910a",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2383,12 +2383,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1278,
+                "_idleStart": 1408,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 311,
+              "duration": 357,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -2411,9 +2411,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:ef8683f8-bc0d-4870-bc36-b5114f622008",
+              "_testId": "urn:uuid:857dd60f-8ec4-4909-9935-58b6f4ac5490",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2424,12 +2424,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5026,
+                "_idleStart": 5526,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 128,
+              "duration": 167,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -2461,9 +2461,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:20de2090-2351-4537-9689-72d45edb3f27",
+              "_testId": "urn:uuid:4f9e438f-b24a-44e9-97cf-6ff58df89b9c",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2474,20 +2474,20 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6516,
+                "_idleStart": 7624,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 67,
+              "duration": 116,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
-                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '42', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5ae4678dcdbacde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
+                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:41 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '42', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5e8271eab40dc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
                 "showDiff": false,
                 "actual": {},
                 "operator": "notStrictEqual",
-                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '42', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5ae4678dcdbacde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:92:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:41 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '42', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5e8271eab40dc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:92:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
               }
             }
           ]
@@ -2508,9 +2508,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:6828dbde-564c-477d-b53c-dbd82f90c009",
+              "_testId": "urn:uuid:b4e7b244-0cd1-492c-b2cb-3cdaa85ed832",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2521,7 +2521,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1591,
+                "_idleStart": 1766,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2543,9 +2543,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:75cba2e4-a212-4f02-a600-47b9abdc8ca2",
+              "_testId": "urn:uuid:d1af4be6-7e86-4350-8492-c33127ff0745",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2556,7 +2556,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5156,
+                "_idleStart": 5694,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2578,9 +2578,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:01dc20a2-c730-49ed-bf68-32f0eb48b42c",
+              "_testId": "urn:uuid:103730bb-2e1f-4c4b-8fa4-795a151d1d72",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2591,7 +2591,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6584,
+                "_idleStart": 7741,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2618,9 +2618,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:7e3e8161-0e32-4523-8f3b-7040a9b5e06f",
+              "_testId": "urn:uuid:94c09111-6d72-411a-b0c5-0af02292833a",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2631,12 +2631,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1591,
+                "_idleStart": 1766,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 327,
+              "duration": 376,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -2659,9 +2659,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:07d7c560-17f8-4115-9428-8459b3825b00",
+              "_testId": "urn:uuid:46b79d23-dea9-4172-b759-4a1826461478",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2672,12 +2672,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5156,
+                "_idleStart": 5694,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 120,
+              "duration": 166,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -2709,9 +2709,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:83a22e56-5477-43ca-8855-863ffdd83fa0",
+              "_testId": "urn:uuid:b3de6338-435f-416c-ae41-d3f37f428729",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2722,20 +2722,20 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6585,
+                "_idleStart": 7741,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 63,
+              "duration": 118,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
-                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '34', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5ae46794d47acde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
+                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:41 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '34', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5e8271f6d6edc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
                 "showDiff": false,
                 "actual": {},
                 "operator": "notStrictEqual",
-                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '34', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5ae46794d47acde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:114:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:41 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '34', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5e8271f6d6edc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:114:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
               }
             }
           ]
@@ -2756,9 +2756,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:8d879cad-ab19-4b49-96ea-25fd54f154ab",
+              "_testId": "urn:uuid:3ce0a390-7900-4efc-9ee1-0d69e5012c94",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2769,7 +2769,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1920,
+                "_idleStart": 2144,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2791,9 +2791,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:5f44700d-99fd-4e1e-8bde-44af3ae41389",
+              "_testId": "urn:uuid:9404766e-8c9c-4bb8-aaee-98893b52fd20",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2804,12 +2804,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5276,
+                "_idleStart": 5860,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 0,
+              "duration": 1,
               "state": "passed",
               "speed": "fast"
             },
@@ -2826,9 +2826,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:452d904b-a006-43cb-b28d-467d7fae2e21",
+              "_testId": "urn:uuid:a246eef5-47ce-4843-96bd-48d147ff2636",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2839,7 +2839,7 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6649,
+                "_idleStart": 7859,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
@@ -2866,9 +2866,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:775ba6a1-50a7-4658-aece-8b450355b1b0",
+              "_testId": "urn:uuid:efb5a99e-b63e-455d-b097-1a6e2ad9a2a1",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2879,12 +2879,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 1920,
+                "_idleStart": 2144,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 317,
+              "duration": 363,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -2907,9 +2907,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:61e7f321-fad6-42be-9225-c8486ae1fe9c",
+              "_testId": "urn:uuid:94867ce1-2ce2-4325-9752-c603f7725ef7",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2920,12 +2920,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5277,
+                "_idleStart": 5861,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 119,
+              "duration": 164,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -2957,9 +2957,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:7154ae16-5ff7-4e1d-b723-df9a8579ccc5",
+              "_testId": "urn:uuid:ffc4956b-8d80-4077-b193-ea30c6889f54",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -2970,20 +2970,20 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6649,
+                "_idleStart": 7859,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 54,
+              "duration": 115,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
-                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '34', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5ae4679ada9acde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
+                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:41 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '34', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5e827202f99dc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
                 "showDiff": false,
                 "actual": {},
                 "operator": "notStrictEqual",
-                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '34', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5ae4679ada9acde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:140:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:41 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '34', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5e827202f99dc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:140:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
               }
             }
           ]
@@ -3004,9 +3004,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:2bdee366-be36-4581-bde1-05fae546b85f",
+              "_testId": "urn:uuid:5c22b364-af43-4c2a-8ec1-f981925e228f",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -3017,12 +3017,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 2238,
+                "_idleStart": 2508,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 365,
+              "duration": 331,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -3045,9 +3045,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:9ae935fa-bbc2-4e08-a3e2-ef3fda76d460",
+              "_testId": "urn:uuid:bd5d923a-c186-4f3c-929d-791911a8b8d0",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -3058,12 +3058,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5396,
+                "_idleStart": 6025,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 118,
+              "duration": 164,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -3093,9 +3093,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:a90889b1-ddc7-465c-bb4f-a410aea61e00",
+              "_testId": "urn:uuid:c1d725c3-73da-4771-affd-adee9ec110ec",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -3106,12 +3106,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6704,
+                "_idleStart": 7976,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 72,
+              "duration": 113,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -3139,9 +3139,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:91506f43-edaf-472a-b820-f05acac513ed",
+              "_testId": "urn:uuid:23a4385a-4bd6-47d8-8e3e-16f0dd46a189",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -3152,12 +3152,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 2604,
+                "_idleStart": 2839,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 393,
+              "duration": 348,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -3180,9 +3180,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:19801a2e-5162-4840-afd1-949f96d2ab21",
+              "_testId": "urn:uuid:d320163d-774c-4c86-880d-092f8529fe37",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -3193,12 +3193,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5515,
+                "_idleStart": 6189,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 120,
+              "duration": 163,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -3230,9 +3230,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:739a25ff-ec83-4ed7-a8db-a625a7b6790e",
+              "_testId": "urn:uuid:0cea0fda-4191-48fc-81dd-38ee86287be6",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -3243,20 +3243,20 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6776,
+                "_idleStart": 8089,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 192,
+              "duration": 118,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
-                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'transfer-encoding': 'chunked', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', 'content-encoding': 'gzip', server: 'cloudflare', 'cf-ray': 'a5ae467a7e69acde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
+                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:41 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'transfer-encoding': 'chunked', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', 'content-encoding': 'gzip', server: 'cloudflare', 'cf-ray': 'a5e827219b70dc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
                 "showDiff": false,
                 "actual": {},
                 "operator": "notStrictEqual",
-                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'transfer-encoding': 'chunked', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', 'content-encoding': 'gzip', server: 'cloudflare', 'cf-ray': 'a5ae467a7e69acde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:174:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:41 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'transfer-encoding': 'chunked', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', 'content-encoding': 'gzip', server: 'cloudflare', 'cf-ray': 'a5e827219b70dc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:174:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
               }
             }
           ]
@@ -3277,9 +3277,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:b0cbd522-6860-40a7-97bb-98f3c7e2957b",
+              "_testId": "urn:uuid:86bd2114-084b-485e-87ce-107e2b9afedd",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -3290,12 +3290,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 2998,
+                "_idleStart": 3188,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 143,
+              "duration": 165,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -3318,9 +3318,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:ad06e6d9-13ef-4f99-8eed-72a87bdf95c7",
+              "_testId": "urn:uuid:dc7050c8-640f-4719-9fdb-adb6eabef0e6",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -3331,12 +3331,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5635,
+                "_idleStart": 6354,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 119,
+              "duration": 164,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -3366,9 +3366,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:85828062-ee7e-4e05-aa6a-7a558125c1e9",
+              "_testId": "urn:uuid:519780d3-814a-4798-b43b-e94c18d96546",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -3379,12 +3379,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6968,
+                "_idleStart": 8207,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 57,
+              "duration": 122,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -3412,9 +3412,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:bf7210fd-358a-4cc7-821e-e2d86d763790",
+              "_testId": "urn:uuid:9ce2580f-9877-4af3-9fb7-283f8998e9a1",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -3425,20 +3425,20 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 3143,
+                "_idleStart": 3354,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 337,
+              "duration": 387,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
-                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { vary: 'Origin,Access-Control-Request-Method,Access-Control-Request-Headers', date: 'Sun, 15 Nov 2026 12:31:47 GMT', 'access-control-allow-origin': '*', 'content-type': 'application/did-resolution;charset=utf-8', 'transfer-encoding': 'chunked', Authorization: 'sanitized to prevent exposure of secrets' }, body: null, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
+                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { vary: 'Origin,Access-Control-Request-Method,Access-Control-Request-Headers', date: 'Sun, 22 Nov 2026 13:06:36 GMT', 'access-control-allow-origin': '*', 'content-type': 'application/did-resolution;charset=utf-8', 'transfer-encoding': 'chunked', Authorization: 'sanitized to prevent exposure of secrets' }, body: null, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
                 "showDiff": false,
                 "actual": {},
                 "operator": "notStrictEqual",
-                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { vary: 'Origin,Access-Control-Request-Method,Access-Control-Request-Headers', date: 'Sun, 15 Nov 2026 12:31:47 GMT', 'access-control-allow-origin': '*', 'content-type': 'application/did-resolution;charset=utf-8', 'transfer-encoding': 'chunked', Authorization: 'sanitized to prevent exposure of secrets' }, body: null, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:214:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { vary: 'Origin,Access-Control-Request-Method,Access-Control-Request-Headers', date: 'Sun, 22 Nov 2026 13:06:36 GMT', 'access-control-allow-origin': '*', 'content-type': 'application/did-resolution;charset=utf-8', 'transfer-encoding': 'chunked', Authorization: 'sanitized to prevent exposure of secrets' }, body: null, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:214:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
               }
             },
             {
@@ -3454,9 +3454,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:5046bcab-8a98-40b8-8c73-fc7fb8964277",
+              "_testId": "urn:uuid:2556a3c8-092c-442a-8f37-60099ae7e742",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -3467,20 +3467,20 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5755,
+                "_idleStart": 6518,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 128,
+              "duration": 174,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
-                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { 'cache-control': 'no-store', 'content-length': '1277', 'content-type': 'application/json', date: 'Sun, 15 Nov 2026 12:31:50 GMT', pragma: 'no-cache', 'referrer-policy': 'strict-origin-when-cross-origin', 'strict-transport-security': 'max-age=31536000; includeSubDomains; preload', 'x-content-type-options': 'nosniff', 'x-frame-options': 'DENY', 'x-xss-protection': '1; mode=block', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
+                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { 'cache-control': 'no-store', 'content-length': '1277', 'content-type': 'application/json', date: 'Sun, 22 Nov 2026 13:06:40 GMT', pragma: 'no-cache', 'referrer-policy': 'strict-origin-when-cross-origin', 'strict-transport-security': 'max-age=31536000; includeSubDomains; preload', 'x-content-type-options': 'nosniff', 'x-frame-options': 'DENY', 'x-xss-protection': '1; mode=block', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
                 "showDiff": false,
                 "actual": {},
                 "operator": "notStrictEqual",
-                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { 'cache-control': 'no-store', 'content-length': '1277', 'content-type': 'application/json', date: 'Sun, 15 Nov 2026 12:31:50 GMT', pragma: 'no-cache', 'referrer-policy': 'strict-origin-when-cross-origin', 'strict-transport-security': 'max-age=31536000; includeSubDomains; preload', 'x-content-type-options': 'nosniff', 'x-frame-options': 'DENY', 'x-xss-protection': '1; mode=block', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:214:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { 'cache-control': 'no-store', 'content-length': '1277', 'content-type': 'application/json', date: 'Sun, 22 Nov 2026 13:06:40 GMT', pragma: 'no-cache', 'referrer-policy': 'strict-origin-when-cross-origin', 'strict-transport-security': 'max-age=31536000; includeSubDomains; preload', 'x-content-type-options': 'nosniff', 'x-frame-options': 'DENY', 'x-xss-protection': '1; mode=block', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:214:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
               }
             },
             {
@@ -3496,9 +3496,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:09e0dc31-3b5d-43e4-9a24-a21a7d59a41c",
+              "_testId": "urn:uuid:154039d2-ad7e-49cd-a3eb-082d1f4da2a9",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -3509,20 +3509,20 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7026,
+                "_idleStart": 8329,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 78,
+              "duration": 98,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
-                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '37', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5ae467c0fedacde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
+                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:41 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '37', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5e827231f95dc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
                 "showDiff": false,
                 "actual": {},
                 "operator": "notStrictEqual",
-                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '37', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5ae467c0fedacde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:214:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:41 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '37', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5e827231f95dc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:214:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
               }
             }
           ]
@@ -3543,9 +3543,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:49ec0211-05ad-4339-8b69-374c46a8033a",
+              "_testId": "urn:uuid:ac5c3b8a-48a8-4276-a0c4-f0ce515124cc",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -3556,12 +3556,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 3481,
+                "_idleStart": 3742,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 323,
+              "duration": 353,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -3584,9 +3584,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:8d4c9abd-3819-478a-947c-d2d247ed4c4e",
+              "_testId": "urn:uuid:9e2f3d34-57d2-4fb0-8cbb-287b32e0f6f0",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -3597,12 +3597,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 5883,
+                "_idleStart": 6692,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 118,
+              "duration": 163,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -3625,9 +3625,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:cfd55463-f318-40ee-88ff-5f77a68f52c9",
+              "_testId": "urn:uuid:c3bc424f-2fb4-4fc3-877a-d38cce6b7a12",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -3638,20 +3638,20 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7105,
+                "_idleStart": 8427,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 78,
+              "duration": 386,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
-                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'transfer-encoding': 'chunked', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', 'content-encoding': 'gzip', server: 'cloudflare', 'cf-ray': 'a5ae467c885bacde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
+                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:42 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'transfer-encoding': 'chunked', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', 'content-encoding': 'gzip', server: 'cloudflare', 'cf-ray': 'a5e82723b8fddc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
                 "showDiff": false,
                 "actual": {},
                 "operator": "notStrictEqual",
-                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'transfer-encoding': 'chunked', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', 'content-encoding': 'gzip', server: 'cloudflare', 'cf-ray': 'a5ae467c885bacde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:231:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:42 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'transfer-encoding': 'chunked', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', 'content-encoding': 'gzip', server: 'cloudflare', 'cf-ray': 'a5e82723b8fddc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:231:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
               }
             }
           ]
@@ -3672,9 +3672,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:e8461fbf-baec-48d2-b83e-3d2bece6a1b9",
+              "_testId": "urn:uuid:dc71ea5d-8e9e-4d27-8000-4f618ce0784d",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -3685,12 +3685,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 3804,
+                "_idleStart": 4095,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 338,
+              "duration": 336,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -3713,9 +3713,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:104be943-0873-41e3-9a00-81d0f61a22d2",
+              "_testId": "urn:uuid:dd6a6306-d889-4662-8dc9-d65f739c1f3f",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -3726,12 +3726,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6001,
+                "_idleStart": 6856,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 119,
+              "duration": 165,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -3754,9 +3754,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:4c75a109-55b8-4d6e-bea4-12d0939616b4",
+              "_testId": "urn:uuid:6453395a-c427-4b35-8150-d550ed024c84",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -3767,20 +3767,20 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7184,
+                "_idleStart": 8814,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 57,
+              "duration": 98,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
-                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '32', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5ae467d08d4acde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
+                "message": "Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:42 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '32', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5e827261f21dc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist",
                 "showDiff": false,
                 "actual": {},
                 "operator": "notStrictEqual",
-                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 15 Nov 2026 12:31:51 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '32', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5ae467d08d4acde-MSP', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:248:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+                "stack": "AssertionError: Expected no response: expected Response { status: 200, statusText: 'OK', headers: Headers { date: 'Sun, 22 Nov 2026 13:06:42 GMT', 'content-type': 'application/ld+json;profile=\"https://w3id.org/did-resolution\"', 'content-length': '32', connection: 'keep-alive', 'cf-cache-status': 'DYNAMIC', 'x-content-type-options': 'nosniff', 'strict-transport-security': 'max-age=15552000; includeSubDomains', server: 'cloudflare', 'cf-ray': 'a5e827261f21dc73-SEA', Authorization: 'sanitized to prevent exposure of secrets' }, body: ReadableStream { locked: false, state: 'readable', supportsBYOB: true }, bodyUsed: false, ok: true, redirected: false, type: 'default', url: '' } to not exist\n    at should.not.exist (node_modules/chai/lib/chai/interface/should.js:208:38)\n    at shouldErrorWithData (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/assertions.js:34:14)\n    at Context.<anonymous> (file:///home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js:248:9)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
               }
             }
           ]
@@ -3801,9 +3801,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "XYG4G3eVWMyPddi2dVgMM",
+              "parent": "rFBedrhAUbxhjKPEpN7dJ",
               "ctx": null,
-              "_testId": "urn:uuid:96967510-52bf-4811-a808-a3fbbe5f74be",
+              "_testId": "urn:uuid:486144e1-4052-48ab-8148-f1ed30a346d2",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -3814,12 +3814,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 4142,
+                "_idleStart": 4432,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 327,
+              "duration": 362,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -3842,9 +3842,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "0UrdISW5QVoweQM4SrSRv",
+              "parent": "DexQOEoMl4_MEfYvYlM3a",
               "ctx": null,
-              "_testId": "urn:uuid:d9900d2b-19ca-4b1f-93c4-d25e9d0abc15",
+              "_testId": "urn:uuid:4ca97d17-8c3a-49f2-89be-e11aac4e24ef",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -3855,12 +3855,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 6122,
+                "_idleStart": 7021,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 118,
+              "duration": 163,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
@@ -3883,9 +3883,9 @@
               "_currentRetry": 0,
               "pending": false,
               "file": "/home/runner/work/did-key-test-suite/did-key-test-suite/tests/10-create.js",
-              "parent": "MQpydLEF-vQW7Rw9SaKGo",
+              "parent": "dAO4qY6XZ7sTAYDGueNWN",
               "ctx": null,
-              "_testId": "urn:uuid:ce98d214-b9eb-4dab-b0ea-636d1699836b",
+              "_testId": "urn:uuid:171a7421-f5ff-4f48-86fe-d45f15d762f1",
               "_events": {},
               "_eventsCount": 1,
               "cell": {
@@ -3896,12 +3896,12 @@
                 "_idleTimeout": -1,
                 "_idlePrev": null,
                 "_idleNext": null,
-                "_idleStart": 7242,
+                "_idleStart": 8913,
                 "_onTimeout": null,
                 "_repeat": null,
                 "_destroyed": true
               },
-              "duration": 57,
+              "duration": 102,
               "state": "failed",
               "err": {
                 "name": "AssertionError",
